@@ -17,7 +17,7 @@ f.addEventListener('submit',e=>{const file=f.querySelector('[type=file]');
 if(file&&file.files[0]&&file.files[0].size>10*1024*1024){e.preventDefault();return say('حجم فایل بیشتر از ۱۰ مگابایت است.')}
 if(/claude/.test(location.hostname)){e.preventDefault();return say('در پیش‌نمایش، ارسال فعال نیست. فرم پس از انتشار سایت کار می‌کند.')}
 if(!to){e.preventDefault();return say('فرم هنوز فعال نشده است: ایمیل نشریه در فایل config.js ثبت نشده.')}
-f.action='https://formsubmit.co/'+encodeURIComponent(to).replace('%40','@');
+f.action='https://formsubmit.co/'+to;
 f.elements['_next'].value=new URL('thanks.html',location.href).href})});
 const cv=$('#cells');if(cv&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const g=cv.getContext('2d');let W,H;const size=()=>{W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight};size();addEventListener('resize',size);
 const D=Array.from({length:45},()=>({x:Math.random(),y:Math.random(),r:Math.random()*2.5+.8,v:Math.random()*.0004+.0001}));
