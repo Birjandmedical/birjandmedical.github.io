@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نسل سفید | نشریهٔ علمی دانشجویی علوم پزشکی بیرجند</title>
+<meta name="description" content="نشریهٔ علمی دانشجویی دانشگاه علوم پزشکی بیرجند">
+<meta property="og:title" content="نسل سفید | نشریهٔ علمی دانشجویی علوم پزشکی بیرجند">
+<meta property="og:description" content="نشریهٔ علمی دانشجویی دانشگاه علوم پزشکی بیرجند">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="logo-w.png" alt=""><span><b>نسل سفید</b><small>Generation White</small></span></a>
+    <button id="burger" aria-label="منو" aria-expanded="false">☰</button>
+    <nav id="nav"><a href="index.html" aria-current=page>خانه</a><a href="index.html#articles">مقالات</a><a href="issue.html">ورق زدن مجله</a><a href="submit.html">ارسال مقاله</a><a href="feedback.html">نظرات و پیشنهادها</a><a href="about.html">دربارهٔ ما</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="hero">
+  <canvas id="cells" aria-hidden="true"></canvas>
+  <div class="wrap hgrid">
+    <div>
+      <span class="pill">شمارهٔ ۱ · زمستان ۱۴۰۵ · ویژهٔ بیماری‌های عفونی</span>
+      <h1>نسل سفید</h1>
+      <p>دریچه‌ای نوآورانه به دنیای علم و پژوهش؛ به قلم دانشجویان پزشکی بیرجند.</p>
+      <div class="cta"><a class="btn gold" href="#articles">خواندن مقالات</a><a class="btn ghost" href="issue.html">ورق زدن مجله</a></div>
+    </div>
+    <div class="orb"><img src="virus.webp" alt="تصویر سه‌بعدی ویروس"></div>
+  </div>
+</section>
+<section class="wrap" id="articles">
+  <div class="shead"><h2>در این شماره</h2><input id="search" type="search" placeholder="جست‌وجو در مقالات…" aria-label="جست‌وجو"></div>
+  <div class="chips"><button data-f="همه" class=on>همه</button><button data-f="مصاحبه">مصاحبه</button><button data-f="خلاصه مقاله">خلاصه مقاله</button><button data-f="کشف و معرفی">کشف و معرفی</button><button data-f="راهنمای دانشجو">راهنمای دانشجو</button></div>
+  <div class="cards"><a class="card big reveal" href="interview.html" data-cat="مصاحبه" data-search="گفت‌وگو با دکتر مسعود ضیائی از روستای بی‌آب‌وبرق تا خط مقدم کرونا؛ خاطرات و توصیه‌های متخصص بیماری‌های عفونی. کرونا طاعون سل ضیایی مصاحبه">
+<div class="thumb"><img src="ziaee.webp" alt="" loading="lazy"></div>
+<div class="txt"><span class="tag">مصاحبه</span><h3>گفت‌وگو با دکتر مسعود ضیائی</h3><p>از روستای بی‌آب‌وبرق تا خط مقدم کرونا؛ خاطرات و توصیه‌های متخصص بیماری‌های عفونی.</p></div></a><a class="card reveal" href="hepatitis-d.html" data-cat="خلاصه مقاله" data-search="بولویرتاید در هپاتیت مزمن D پیشرفت در درمان، چالش‌ها در مراقبت. کبد HDV Bulevirtide خلاصه مقاله">
+<div class="thumb"><img src="h-liver.webp" alt="" loading="lazy"></div>
+<div class="txt"><span class="tag">خلاصه مقاله</span><h3>بولویرتاید در هپاتیت مزمن D</h3><p>پیشرفت در درمان، چالش‌ها در مراقبت.</p></div></a><a class="card reveal" href="candidiasis.html" data-cat="خلاصه مقاله" data-search="کاندیدیازیس دهانی و بیماران همودیالیزی چارچوبی برای پیشگیری و مدیریت یک عفونت فرصت‌طلب شایع. قارچ دیالیز Candida خلاصه مقاله">
+<div class="thumb"><img src="h-mouth.webp" alt="" loading="lazy"></div>
+<div class="txt"><span class="tag">خلاصه مقاله</span><h3>کاندیدیازیس دهانی و بیماران همودیالیزی</h3><p>چارچوبی برای پیشگیری و مدیریت یک عفونت فرصت‌طلب شایع.</p></div></a><a class="card reveal" href="technologies.html" data-cat="کشف و معرفی" data-search="فناوری‌های نوین در مبارزه با عفونت از هوش مصنوعی تا فاژدرمانی؛ شش فناوری آینده‌ساز. CRISPR واکسن فاژ فاضلاب کشف و معرفی">
+<div class="thumb"><img src="h-tech.webp" alt="" loading="lazy"></div>
+<div class="txt"><span class="tag">کشف و معرفی</span><h3>فناوری‌های نوین در مبارزه با عفونت</h3><p>از هوش مصنوعی تا فاژدرمانی؛ شش فناوری آینده‌ساز.</p></div></a><a class="card reveal" href="books.html" data-cat="کشف و معرفی" data-search="پنج کتاب ارزشمند میکروب‌شناسی از مبانی پایه تا درک عمیق بیماری‌های عفونی. جاوتز مورای لوینسون براک بیلی کشف و معرفی">
+<div class="thumb"><img src="h-books.webp" alt="" loading="lazy"></div>
+<div class="txt"><span class="tag">کشف و معرفی</span><h3>پنج کتاب ارزشمند میکروب‌شناسی</h3><p>از مبانی پایه تا درک عمیق بیماری‌های عفونی.</p></div></a><a class="card wide reveal" href="scoring.html" data-cat="راهنمای دانشجو" data-search="امتیازدهی فعالیت‌های پژوهشی (بند «ک») ده مادهٔ دستورالعمل به زبان ساده، همراه با محاسبه‌گر سهم نویسنده. استعداد درخشان امتیاز پایان‌نامه راهنمای دانشجو">
+<div class="thumb"><img src="h-score.webp" alt="" loading="lazy"></div>
+<div class="txt"><span class="tag">راهنمای دانشجو</span><h3>امتیازدهی فعالیت‌های پژوهشی (بند «ک»)</h3><p>ده مادهٔ دستورالعمل به زبان ساده، همراه با محاسبه‌گر سهم نویسنده.</p></div></a></div>
+  <p id="empty" hidden>مطلبی پیدا نشد.</p>
+</section>
+<section class="quote"><div class="wrap narrow reveal"><blockquote>«اگر باور افراد را عوض کنید، چقدر روی سلامت تأثیر دارد.»</blockquote><a href="interview.html">دکتر مسعود ضیائی — متن کامل گفت‌وگو ←</a></div></section>
+<section class="wrap narrow editorial reveal">
+  <img src="logo.png" alt="نشان نسل سفید" class="mark">
+  <h2>نخستین قدم</h2>
+  <p>در مسیر پویای علم و پژوهش، هر آغاز، گامی ارزشمند به‌سوی پیشرفت است. با همراهی اساتید گران‌قدر و همت جمعی دانشجویان پزشکی دانشگاه علوم پزشکی بیرجند، نخستین شمارهٔ نشریهٔ علمی دانشجویی «نسل سفید» منتشر می‌شود.</p>
+  <p>هدف ما، انعکاس دستاوردهای علمی، معرفی موفقیت‌های دانشگاه و ایجاد بستری برای تبادل اندیشه و گفت‌وگوی علمی است. امید است این آغاز، سرآغاز مسیری پربار در گسترش دانش و ارتقای پژوهش باشد.</p>
+  <b>سردبیر مجلهٔ علمی دانشجویی نسل سفید</b>
+</section>
+<section class="wrap narrow reveal joinus"><h2>شما هم بنویسید</h2><p>مطلب علمی دارید یا پیشنهادی برای شمارهٔ بعد؟</p><div class="cta"><a class="btn gold" href="submit.html">ارسال مقاله</a><a class="btn" href="feedback.html">ثبت نظر</a></div></section>
+
+</main>
+<footer>
+  <div class="wrap foot">
+    <div><img src="logo-w.png" alt="" width="70"><p><b>نسل سفید</b><br>نشریهٔ علمی دانشجویی دانشگاه علوم پزشکی بیرجند</p></div>
+    <div><h4>بخش‌ها</h4><a href="index.html" aria-current=page>خانه</a><a href="index.html#articles">مقالات</a><a href="issue.html">ورق زدن مجله</a><a href="submit.html">ارسال مقاله</a><a href="feedback.html">نظرات و پیشنهادها</a><a href="about.html">دربارهٔ ما</a></div>
+    <div><h4>دبیرخانه</h4><p>خراسان جنوبی، بیرجند، خیابان غفاری، دانشگاه علوم پزشکی و خدمات بهداشتی درمانی بیرجند، دانشکدهٔ پزشکی، انجمن علمی دانشجویی</p></div>
+  </div>
+  <p class="wrap legal">مطالب پزشکی این نشریه آموزشی است و جایگزین نظر پزشک نیست. · نسخهٔ آزمایشی سایت</p>
+</footer>
+<script src="config.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ارسال مقاله | نسل سفید</title>
+<meta name="description" content="ارسال مقاله و مطلب علمی برای نشریهٔ نسل سفید">
+<meta property="og:title" content="ارسال مقاله | نسل سفید">
+<meta property="og:description" content="ارسال مقاله و مطلب علمی برای نشریهٔ نسل سفید">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="logo-w.png" alt=""><span><b>نسل سفید</b><small>Generation White</small></span></a>
+    <button id="burger" aria-label="منو" aria-expanded="false">☰</button>
+    <nav id="nav"><a href="index.html">خانه</a><a href="index.html#articles">مقالات</a><a href="issue.html">ورق زدن مجله</a><a href="submit.html" aria-current=page>ارسال مقاله</a><a href="feedback.html">نظرات و پیشنهادها</a><a href="about.html">دربارهٔ ما</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="wrap narrow prose">
+<h1>ارسال مقاله</h1>
+<p class="lead">مقاله، خلاصه‌مقاله، مصاحبه یا معرفی کتاب خود را برای تحریریه بفرستید.</p>
+<div class="steps"><div><b>۱. ارسال</b>فرم را پر کنید و فایل را پیوست کنید.</div><div><b>۲. بررسی</b>تحریریه مطلب را بررسی و در صورت نیاز اصلاح درخواست می‌کند.</div><div><b>۳. انتشار</b>مطلب پذیرفته‌شده در نشریه و سایت منتشر می‌شود.</div></div>
+<div class="note"><b>پیش از ارسال:</b><ul><li>منابع مطلب را ذکر کنید.</li><li>فایل Word یا PDF، حداکثر ۱۰ مگابایت.</li><li>تصویر یا اطلاعات بیمار فقط با رضایت‌نامهٔ کتبی و بدون مشخصات هویتی.</li></ul></div><form class="form" method="POST" enctype="multipart/form-data" data-subject="نسل سفید: مقالهٔ جدید">
+<input type="hidden" name="_subject" value="نسل سفید: مقالهٔ جدید"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next">
+<input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off">
+
+<div class="two"><label>نام و نام خانوادگی<input name="نام" required autocomplete="name"></label>
+<label>ایمیل<input type="email" name="email" required dir="ltr" autocomplete="email"></label></div>
+<div class="two"><label>رشته و مقطع<input name="رشته و مقطع" required></label>
+<label>نوع مطلب<select name="نوع مطلب"><option>مقالهٔ مروری</option><option>خلاصه‌مقاله</option><option>مصاحبه</option><option>معرفی کتاب یا فناوری</option><option>سایر</option></select></label></div>
+<label>عنوان مطلب<input name="عنوان" required></label>
+<label>چکیده یا توضیح کوتاه<textarea name="چکیده" rows="5" maxlength="2000"></textarea></label>
+<label>فایل مطلب<input type="file" name="attachment" accept=".doc,.docx,.pdf" required></label>
+<label class="opt"><input type="checkbox" name="تعهد" value="پذیرفتم" required> تأیید می‌کنم مطلب حاصل کار خودم (و همکاران نام‌برده) است، جای دیگری منتشر نشده و موارد بالا رعایت شده است.</label>
+<p class="fmsg" role="alert" hidden></p>
+<button class="btn gold" type="submit">ارسال مقاله</button>
+</form></section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div><img src="logo-w.png" alt="" width="70"><p><b>نسل سفید</b><br>نشریهٔ علمی دانشجویی دانشگاه علوم پزشکی بیرجند</p></div>
+    <div><h4>بخش‌ها</h4><a href="index.html">خانه</a><a href="index.html#articles">مقالات</a><a href="issue.html">ورق زدن مجله</a><a href="submit.html" aria-current=page>ارسال مقاله</a><a href="feedback.html">نظرات و پیشنهادها</a><a href="about.html">دربارهٔ ما</a></div>
+    <div><h4>دبیرخانه</h4><p>خراسان جنوبی، بیرجند، خیابان غفاری، دانشگاه علوم پزشکی و خدمات بهداشتی درمانی بیرجند، دانشکدهٔ پزشکی، انجمن علمی دانشجویی</p></div>
+  </div>
+  <p class="wrap legal">مطالب پزشکی این نشریه آموزشی است و جایگزین نظر پزشک نیست. · نسخهٔ آزمایشی سایت</p>
+</footer>
+<script src="config.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نظرات و پیشنهادها | نسل سفید</title>
+<meta name="description" content="نظر، پیشنهاد یا انتقاد خود را برای تحریریه بفرستید">
+<meta property="og:title" content="نظرات و پیشنهادها | نسل سفید">
+<meta property="og:description" content="نظر، پیشنهاد یا انتقاد خود را برای تحریریه بفرستید">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="logo-w.png" alt=""><span><b>نسل سفید</b><small>Generation White</small></span></a>
+    <button id="burger" aria-label="منو" aria-expanded="false">☰</button>
+    <nav id="nav"><a href="index.html">خانه</a><a href="index.html#articles">مقالات</a><a href="issue.html">ورق زدن مجله</a><a href="submit.html">ارسال مقاله</a><a href="feedback.html" aria-current=page>نظرات و پیشنهادها</a><a href="about.html">دربارهٔ ما</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="wrap narrow prose">
+<h1>نظرات، پیشنهادها و انتقادها</h1>
+<p class="lead">صدای شما نشریه را بهتر می‌کند. نام و ایمیل اختیاری است.</p><form class="form" method="POST" enctype="multipart/form-data" data-subject="نسل سفید: نظر جدید">
+<input type="hidden" name="_subject" value="نسل سفید: نظر جدید"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next">
+<input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off">
+
+<fieldset><legend>نوع پیام</legend>
+<label class="opt"><input type="radio" name="نوع" value="نظر" checked> نظر</label>
+<label class="opt"><input type="radio" name="نوع" value="پیشنهاد"> پیشنهاد</label>
+<label class="opt"><input type="radio" name="نوع" value="انتقاد"> انتقاد</label></fieldset>
+<div class="two"><label>نام (اختیاری)<input name="نام" autocomplete="name"></label>
+<label>ایمیل، اگر پاسخ می‌خواهید<input type="email" name="email" dir="ltr" autocomplete="email"></label></div>
+<label>متن پیام<textarea name="پیام" rows="7" required maxlength="3000"></textarea></label>
+<p class="fmsg" role="alert" hidden></p>
+<button class="btn gold" type="submit">ارسال پیام</button>
+</form></section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div><img src="logo-w.png" alt="" width="70"><p><b>نسل سفید</b><br>نشریهٔ علمی دانشجویی دانشگاه علوم پزشکی بیرجند</p></div>
+    <div><h4>بخش‌ها</h4><a href="index.html">خانه</a><a href="index.html#articles">مقالات</a><a href="issue.html">ورق زدن مجله</a><a href="submit.html">ارسال مقاله</a><a href="feedback.html" aria-current=page>نظرات و پیشنهادها</a><a href="about.html">دربارهٔ ما</a></div>
+    <div><h4>دبیرخانه</h4><p>خراسان جنوبی، بیرجند، خیابان غفاری، دانشگاه علوم پزشکی و خدمات بهداشتی درمانی بیرجند، دانشکدهٔ پزشکی، انجمن علمی دانشجویی</p></div>
+  </div>
+  <p class="wrap legal">مطالب پزشکی این نشریه آموزشی است و جایگزین نظر پزشک نیست. · نسخهٔ آزمایشی سایت</p>
+</footer>
+<script src="config.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
