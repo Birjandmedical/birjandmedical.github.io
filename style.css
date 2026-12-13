@@ -29,7 +29,7 @@ h2{font-size:26px;font-weight:900;color:var(--navy2)}
 input,select{font:inherit;border:1px solid var(--line);border-radius:12px;padding:9px 16px;background:#fff;color:var(--ink)}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 26px}
 .chips button,.vbar button,.vbar a{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:99px;padding:5px 18px;cursor:pointer}
-.chips .on{background:var(--navy2);color:#fff;border-color:var(--navy2)}
+.chips a.chip-fun{font-size:14px;font-weight:700;background:var(--gold);color:#1b2140;border-radius:99px;padding:5px 18px}.play{display:inline-block;align-self:flex-start;margin-top:14px;background:var(--navy2);color:#fff;border-radius:99px;padding:6px 20px;font-size:14px;font-weight:700}.chips .on{background:var(--navy2);color:#fff;border-color:var(--navy2)}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,opacity .6s}
 .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(23,34,74,.14)}
